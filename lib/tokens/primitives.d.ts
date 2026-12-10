@@ -1,0 +1,84 @@
+export declare const primitives: {
+    readonly neutral: {
+        readonly 0: '#ffffff';
+        readonly 50: '#fafafa';
+        readonly 100: '#f4f4f5';
+        readonly 200: '#e4e4e7';
+        readonly 300: '#d4d4d8';
+        readonly 400: '#a1a1aa';
+        readonly 500: '#71717a';
+        readonly 600: '#52525b';
+        readonly 700: '#3f3f46';
+        readonly 800: '#27272a';
+        readonly 850: '#1f1f23';
+        readonly 900: '#18181b';
+        readonly 950: '#09090b';
+    };
+    readonly navy: {
+        readonly 0: '#ffffff';
+        readonly 50: '#f3f9fb';
+        readonly 100: '#e8f4f8';
+        readonly 200: '#d3e4ec';
+        readonly 300: '#b4ccd8';
+        readonly 400: '#8baab8';
+        readonly 500: '#557584';
+        readonly 600: '#3c5566';
+        readonly 700: '#1d3654';
+        readonly 800: '#132a49';
+        readonly 850: '#0d1f3c';
+        readonly 900: '#0a1628';
+        readonly 950: '#040810';
+    };
+    readonly green: {
+        readonly 50: '#f0fdf4';
+        readonly 100: '#dcfce7';
+        readonly 200: '#bbf7d0';
+        readonly 300: '#86efac';
+        readonly 400: '#4ade80';
+        readonly 500: '#22c55e';
+        readonly 600: '#16a34a';
+        readonly 700: '#15803d';
+        readonly 800: '#166534';
+        readonly 900: '#14532d';
+    };
+    readonly amber: {
+        readonly 50: '#fffbeb';
+        readonly 100: '#fef3c7';
+        readonly 200: '#fde68a';
+        readonly 300: '#fcd34d';
+        readonly 400: '#fbbf24';
+        readonly 500: '#f59e0b';
+        readonly 600: '#d97706';
+        readonly 700: '#b45309';
+        readonly 800: '#92400e';
+        readonly 900: '#78350f';
+    };
+    readonly red: {
+        readonly 50: '#fef2f2';
+        readonly 100: '#fee2e2';
+        readonly 200: '#fecaca';
+        readonly 300: '#fca5a5';
+        readonly 400: '#f87171';
+        readonly 500: '#ef4444';
+        readonly 600: '#dc2626';
+        readonly 700: '#b91c1c';
+        readonly 800: '#991b1b';
+        readonly 900: '#7f1d1d';
+    };
+    readonly blue: {
+        readonly 50: '#eff6ff';
+        readonly 100: '#dbeafe';
+        readonly 200: '#bfdbfe';
+        readonly 300: '#93c5fd';
+        readonly 400: '#60a5fa';
+        readonly 500: '#3b82f6';
+        readonly 600: '#2563eb';
+        readonly 700: '#1d4ed8';
+        readonly 800: '#1e40af';
+        readonly 900: '#1e3a8a';
+    };
+};
+export type NeutralStep = 0 | 50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 850 | 900 | 950;
+export type ColorStep = 50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900;
+export type NeutralScale = Record<NeutralStep, string>;
+export type ColorScale = Record<ColorStep, string>;
