@@ -4,6 +4,8 @@ The React Native side of the UI Kit Figma library (v1.3). Colors, themes, radius
 
 The package holds design values, `Icon` and `GradientView`. It does not contain code versions of the kit components such as `Mobile/Button` or `Mobile/ListItem`.
 
+For web projects (React, Next.js, or plain CSS) use [`@ahmettkuurt/ui-kit-web`](https://www.npmjs.com/package/@ahmettkuurt/ui-kit-web), which lives in the [`web`](web) folder of this repository. Both packages are built from the same tokens and use the same names.
+
 ## 1. Install
 
 ```sh
